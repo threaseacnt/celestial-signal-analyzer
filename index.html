@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celestial Signal Analyzer - Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a tech look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Celestial Signal Analyzer</h1>
+            <p>Advanced Real-time Frequency Measurement System</p>
+        </header>
+
+        <div class="visualizer-box">
+            <canvas id="visualizer"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">Initialize Sensor</button>
+            <button id="stopBtn" disabled>Stop Analysis</button>
+        </div>
+
+        <div class="status">
+            <div class="status-item">FFT Size: <span id="fftVal">2048</span></div>
+            <div class="status-item">Peak Freq: <span id="peakVal">0 Hz</span></div>
+            <div class="status-item">Sampling: <span id="sampleVal">44.1 kHz</span></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
